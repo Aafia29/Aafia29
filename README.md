@@ -1,9 +1,9 @@
 Hi, I'm Aafia29
 
-I'm an Electronics Engineering student passionate about 
-Frontend Development, **UI/UX Design, and building creative web and mobile applications.
+I'm an Electronics Engineering student passionate about **Frontend Development**, 
+**UI/UX Design**, and building **creative web and mobile applications.**
 
-About Me
+About Me:
 
 - 🎓 Electronics Engineering Student
 - 💻 Interested in Frontend Development
@@ -11,7 +11,7 @@ About Me
 - 📱 Building creative web and mobile applications
 - 🚀 Always learning and working on new projects
 
-Skills
+Skills:
 
 - HTML
 - CSS
