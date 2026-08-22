@@ -1,16 +1,28 @@
-## Hi there 👋
+Hi, I'm Aafia29
 
-<!--
-**Aafia29/Aafia29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Electronics Engineering student passionate about 
+Frontend Development, **UI/UX Design, and building creative web and mobile applications.
 
-Here are some ideas to get you started:
+About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Electronics Engineering Student
+- 💻 Interested in Frontend Development
+- 🎨 Passionate about UI/UX Design
+- 📱 Building creative web and mobile applications
+- 🚀 Always learning and working on new projects
+
+Skills
+
+- HTML
+- CSS
+- JavaScript
+- React
+- UI/UX Design
+- Git & GitHub
+
+Featured Projects
+
+Check out my repositories to see my latest projects and development work.
+## 🔗 Connect With Me
+
+- GitHub: https://github.com/Aafia29
