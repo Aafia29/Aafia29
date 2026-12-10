@@ -22,7 +22,17 @@ Skills:
 
 Featured Projects
 
+## Featured Projects
+
+### Unsaid – Emotional Healing Companion
+
+A privacy-focused web app designed to support people through relationship and friendship challenges, emotional reflection, journaling, and personal growth.
+
+- **Live App:** [Unsaid](https://unsaid-healing.netlify.app/)
+- **Source Code:** Private Repository
+
 Check out my repositories to see my latest projects and development work.
+
 ## 🔗 Connect With Me
 
-- GitHub: https://github.com/Aafia29
+- GitHub: [https://github.com/Aafia29](https://github.com/Aafia29)
