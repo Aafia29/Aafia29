@@ -20,8 +20,6 @@ Skills:
 - UI/UX Design
 - Git & GitHub
 
-Featured Projects
-
 ## Featured Projects
 
 ### Unsaid – Emotional Healing Companion
