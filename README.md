@@ -23,6 +23,7 @@ Skills:
 
 ## Featured Projects
 
+
 ### Unsaid – Emotional Healing Companion
 
 A privacy-focused web app designed to support people through relationship and friendship challenges, emotional reflection, journaling, and personal growth.
