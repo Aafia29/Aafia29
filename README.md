@@ -20,6 +20,7 @@ Skills:
 - UI/UX Design
 - Git & GitHub
 
+
 ## Featured Projects
 
 ### Unsaid – Emotional Healing Companion
@@ -27,8 +28,9 @@ Skills:
 A privacy-focused web app designed to support people through relationship and friendship challenges, emotional reflection, journaling, and personal growth.
 
 - **Live App:** [Unsaid](https://unsaid-healing.netlify.app/)
+- **Project Demo:** [Watch Unsaid Walkthrough](https://youtu.be/I2mNlNwwruU)
 - **Source Code:** Private Repository
-
+  
 Check out my repositories to see my latest projects and development work.
 
 ## 🔗 Connect With Me
